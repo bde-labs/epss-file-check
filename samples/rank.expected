@@ -1,0 +1,5 @@
+samples/rank.csv:9 rank error: CVE-2024-0007 percentile 0.5 is outside lt=6/10 to le=7/10 (tolerance 0.00002) for epss 0.2
+samples/rank.csv:0 rank info: rank bounds computed on a tiny population (n=10)
+samples/rank.csv:0 rank info: 0 distinct scores carry more than one percentile (allowed: scores are rounded)
+summary: samples/rank.csv rows=10 scientific=0 model_version=v2026.06.15 score_date=2026-07-01T12:00:00Z
+total: error=1 warning=0 info=2

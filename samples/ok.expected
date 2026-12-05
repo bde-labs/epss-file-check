@@ -1,0 +1,4 @@
+samples/ok.csv:0 rank info: rank bounds computed on a tiny population (n=10)
+samples/ok.csv:0 rank info: 0 distinct scores carry more than one percentile (allowed: scores are rounded)
+summary: samples/ok.csv rows=10 scientific=0 model_version=v2026.06.15 score_date=2026-07-01T12:00:00Z
+total: error=0 warning=0 info=2

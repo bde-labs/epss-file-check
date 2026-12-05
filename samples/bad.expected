@@ -1,0 +1,14 @@
+samples/bad.csv:1 header warning: model_version v2025.03.14 on 2026-06-15: expected v2026.06.15 for score dates from 2026-06-15
+samples/bad.csv:4 rows error: cve "CVE-2024-1" does not match CVE-YYYY-NNNN (four or more digits)
+samples/bad.csv:5 rows error: CVE-2024-0001 appears on lines 3 and 5
+samples/bad.csv:6 rows error: epss 1.00001 is outside 0 to 1
+samples/bad.csv:7 rows error: epss "-0.1" is not a plain decimal number
+samples/bad.csv:8 rows error: row has 4 fields; the header has 3
+samples/bad.csv:9 rows error: epss " 0.1" contains a space or a double quote
+samples/bad.csv:10 rows error: cve "\"CVE-2024-0007\"" contains a space or a double quote
+samples/bad.csv:11 rows warning: epss 0.1234567 has 7 decimal places (more than 5)
+samples/bad.csv:12 rows warning: blank line
+samples/bad.csv:0 rows info: 1 number in scientific notation
+samples/bad.csv:0 rank info: rank checks skipped: the rows have errors
+summary: samples/bad.csv rows=10 scientific=1 model_version=v2025.03.14 score_date=2026-06-15T12:00:00Z
+total: error=7 warning=3 info=2

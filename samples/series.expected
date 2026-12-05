@@ -1,0 +1,10 @@
+samples/previous.csv:0 rows info: 1 number in scientific notation
+samples/previous.csv:0 rank info: rank bounds computed on a tiny population (n=9)
+samples/previous.csv:0 rank info: 0 distinct scores carry more than one percentile (allowed: scores are rounded)
+samples/ok.csv:0 rank info: rank bounds computed on a tiny population (n=10)
+samples/ok.csv:0 rank info: 0 distinct scores carry more than one percentile (allowed: scores are rounded)
+samples/ok.csv:0 series warning: model_version changed (v2025.03.14 to v2026.06.15): scores shift at a model boundary, so a series across these two files measures the method change
+samples/ok.csv:0 series info: CVEs added 2, removed 1 (first removed: CVE-2024-0011)
+summary: samples/previous.csv rows=9 scientific=1 model_version=v2025.03.14 score_date=2026-06-14T12:55:00Z
+summary: samples/ok.csv rows=10 scientific=0 model_version=v2026.06.15 score_date=2026-07-01T12:00:00Z
+total: error=0 warning=1 info=6
